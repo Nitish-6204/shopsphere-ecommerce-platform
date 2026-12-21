@@ -28,7 +28,7 @@ export default function Navbar() {
 
           {/* ── Logo ── */}
           <Link to="/" className="font-serif text-[1.6rem] tracking-tight leading-none mr-8 flex-shrink-0">
-            Nexo<span className="text-accent">ra</span>
+           Shop<span className="text-accent">Sphere</span>
           </Link>
 
           {/* ── Centre nav links ── */}
