@@ -27,7 +27,7 @@ const footerSections = [
       { label: 'Careers',        to: '/careers'    },
       { label: 'Press & Media',  to: '/press'      },
       { label: 'Sustainability', to: '/green'      },
-      { label: 'Sell on Nexora', to: '/register'   },
+      { label: 'Sell on ShopSphere', to: '/register'   },
     ],
   },
 ]
@@ -45,7 +45,7 @@ export default function Footer() {
           {/* Brand column */}
           <div>
             <Link to="/" className="font-serif text-2xl text-white inline-block mb-4">
-              Nexo<span className="text-accent">ra</span>
+              Shop<span className="text-accent">Sphere</span>
             </Link>
             <p className="text-sm leading-relaxed max-w-[240px] mb-6">
               Your destination for the best in electronics, fashion, and lifestyle — delivered across India with care.
@@ -70,7 +70,7 @@ export default function Footer() {
             <div className="space-y-2">
               <p className="text-xs font-bold uppercase tracking-widest text-white/30 mb-3">Contact</p>
               <p className="text-sm flex items-center gap-2">
-                <span>📧</span> support@nexora.in
+                <span>📧</span> support@shopsphere.in.in
               </p>
               <p className="text-sm flex items-center gap-2">
                 <span>📞</span> 1800-123-4567
@@ -107,7 +107,7 @@ export default function Footer() {
         <div className="max-w-[1280px] mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-4">
 
           <p className="text-xs order-2 sm:order-1">
-            © 2026 Nexora Commerce Pvt. Ltd. All rights reserved.
+            © 2026 ShopSphere. All rights reserved.
           </p>
 
           {/* Payment icons */}
