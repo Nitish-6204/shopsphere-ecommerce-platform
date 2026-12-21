@@ -31,7 +31,7 @@ export default function LoginPage() {
     <main className="min-h-[85vh] flex items-center justify-center px-6 py-16">
       <div className="w-full max-w-[400px]">
         <div className="text-center mb-10">
-          <Link to="/" className="font-serif text-3xl text-ink inline-block">Nexo<span className="text-accent">ra</span></Link>
+          <Link to="/" className="font-serif text-3xl text-ink inline-block">Shop<span className="text-accent">Sphere</span></Link>
           <p className="text-ink-soft text-sm mt-2">Sign in to your account</p>
         </div>
 
