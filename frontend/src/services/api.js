@@ -10,7 +10,7 @@
  *   PUT   /products/{id}      SELLER only                   → void
  *   DELETE /products/{id}     SELLER only                   → void
  */
-const BASE = `${import.meta.env.VITE_API_URL.replace(/\/$/, '')}`
+const BASE = (import.meta.env.VITE_API_URL || 'https://shopsphere-backend-m1nq.onrender.com').replace(/\/$/, '')
 console.log("BASE =", BASE);
 
 export const saveToken     = (t)   => localStorage.setItem('jwt_token',  t)
