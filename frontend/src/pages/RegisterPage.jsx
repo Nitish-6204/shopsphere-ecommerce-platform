@@ -30,7 +30,7 @@ export default function RegisterPage() {
     if (form.password.length < 4)       { setLE('Password must be at least 4 characters.'); return }
     try {
       await register({ username: form.username, password: form.password, role: form.role })
-      showToast('Account created! Welcome to Nexora 🎉', 'success')
+      showToast('Account created! Welcome to ShopSphere 🎉', 'success')
       navigate(form.role === 'SELLER' ? '/seller' : '/products')
     } catch { /* shown via context.error */ }
   }
@@ -42,7 +42,7 @@ export default function RegisterPage() {
     <main className="min-h-[85vh] flex items-center justify-center px-6 py-16">
       <div className="w-full max-w-[420px]">
         <div className="text-center mb-10">
-          <Link to="/" className="font-serif text-3xl text-ink inline-block">Nexo<span className="text-accent">ra</span></Link>
+          <Link to="/" className="font-serif text-3xl text-ink inline-block">Shop<span className="text-accent">Sphere</span></Link>
           <p className="text-ink-soft text-sm mt-2">Create your free account</p>
         </div>
 
